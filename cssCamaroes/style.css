@@ -1,5 +1,5 @@
 body {
-    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/2bim/imagens/abstract.png');
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../imagens/abstract.png');
     background-repeat: repeat;
     background-size: 400px 500px;
     min-height: 100vh; /* Faz o body ter pelo menos a altura total da janela*/
