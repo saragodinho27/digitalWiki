@@ -1,0 +1,185 @@
+body {
+            background-color: #111;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .episodio {
+            background: #222;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        .episodio h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            aspect-ratio: 16/9;
+            border: none;
+            border-radius: 10px;
+        }
+
+
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+        margin: 20px 10px;
+        text-align: center;
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-bottom: 30px;
+    }
+
+    .episodio {
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .episodio h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+    }
+
+    .logo2 {
+        width: 150px;
+        display: block;
+        margin: auto;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        width: 90%;
+    }
+
+    .button-a {
+        width: 180px;
+    }
+}
+
+
+/* =========================================
+   TABLET (601px até 1024px)
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    h1 {
+        font-size: 36px;
+        text-align: center;
+        margin: 30px 0;
+    }
+
+    .container {
+        width: 92%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding-bottom: 40px;
+    }
+
+    .episodio {
+        padding: 15px;
+    }
+
+    .episodio h2 {
+        font-size: 20px;
+    }
+
+    iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+    }
+
+    .logo2 {
+        width: 180px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================================
+   DESKTOP (1025px ou mais)
+========================================= */
+
+@media (min-width: 1025px) {
+
+    h1 {
+        font-size: 48px;
+        text-align: center;
+        margin: 40px 0;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 30px;
+        padding-bottom: 50px;
+    }
+
+    .episodio {
+        padding: 18px;
+    }
+
+    .episodio h2 {
+        font-size: 24px;
+    }
+
+    iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+    }
+
+    .logo2 {
+        width: 220px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+    }
+}

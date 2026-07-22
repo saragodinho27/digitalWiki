@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Circus Wiki - Login</title>
+    <link rel="stylesheet" href="./cssLogin/login.css"> 
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-top">
+                <a href="./index.html" class="button-a">X</a>
+            </div>
+
+            <div>
+                <img src="./imagens/logo2.png" alt="Logo da Wiki" class="logo2">
+            </div>
+
+            <ul class="nav-links">
+                    <li><a href="./inicio.html"><button class="button-a">Home</button></a></li>
+                    <li><a href="./episodios.html"><button class="button-a">Episódios</button></a></li>
+                    <li><a href="./tierList.html"><button class="button-a">Tier Lists</button></a></li>
+                    <li><a href="./login.html"><button class="button-a">Fazer Login</button></a></li>
+            </ul>
+        </nav>
+        
+        <nav class="nav-background"></nav>
+    </header>
+
+    <!-- FORMULÁRIO DE LOGIN SIMPLES -->
+    <main>
+        <form class="tela-form">
+            <h2>Criar Conta</h2>
+
+            <label for="inputname">Nome:</label>
+            <input type="text" id="inputname" required placeholder="Digite qualquer nome...">
+
+            <label for="inputpassword">Senha:</label>
+            <div class="password-container">
+                <input type="password" id="inputpassword" required placeholder="Digite uma senha...">
+                <span class="icon-mostrar">👁️</span>
+                <span class="icon-desmostrar">🙈</span>
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <div class="mensagem-ja-entrou" style="display: none;">
+            <h2>Opa, você já entrou no circo!</h2>
+            <p>E uma vez que entra, não pode sair :D</p>
+        </div>
+    </main>
+
+    <script src="./javaScripts/login.js"></script> <!--Carrega e executa o JavaScript na página.-->
+</body>
+</html>
